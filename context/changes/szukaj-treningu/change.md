@@ -77,6 +77,7 @@ archived_at: null
 ## Zatrzymania autopilota
 
 - czas: 2026-12-12 12:54 · krok: implement · powód: odmowa uprawnień: Bash: git add src/index.js test/szukaj.test.js narzedzia/na_zywo_szukaj.js CLAUDE.md context/changes/szukaj-treningu/plan.md context/changes/szukaj-treningu/change.md context/changes/szukaj-treningu/runs; python3 /tmp/przebieg-rozmowy-4z44cwqw/grupa-1/publikacja-bezpieczenstwo/sta… · zrobiono: przyjęcie · skutek: krok przyjęty, łańcuch dalej
+- czas: 2026-12-12 12:56 · krok: przygotowanie-wdrozenia · powód: otwarta sprawa bezpieczeństwa A w rejestrze ograniczeń context/foundation/limitations.md commitu a0c1b99, który idzie dalej: D-001 Lista treningów bez logowania — Co odłożone: strona `/` pokazuje treningi Ani każdemu, kto zna adres produkcji, bo aplikacja nie ma kont ani logowania (wyciek danych uż… · zrobiono: — · skutek: —
 
 ## Decyzje triage
 

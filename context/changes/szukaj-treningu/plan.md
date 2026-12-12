@@ -62,6 +62,6 @@ Zmienia układ: nie
 
 #### Automated
 
-- [ ] 1.1 Szukanie w stronie i testy odpowiedzi
-- [ ] 1.2 Starter sprawdzenia na żywo i linia w CLAUDE.md
-- [ ] 1.3 Pełny zestaw testów
+- [x] 1.1 Szukanie w stronie i testy odpowiedzi
+- [x] 1.2 Starter sprawdzenia na żywo i linia w CLAUDE.md
+- [x] 1.3 Pełny zestaw testów

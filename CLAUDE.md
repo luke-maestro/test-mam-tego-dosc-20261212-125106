@@ -30,6 +30,7 @@ Strona nie ma usług lokalnych. Startery sprawdzenia na żywo z `PORT` uruchamia
 ## Sprawdzenie na żywo
 
 - strona: `node narzedzia/na_zywo.js`
+- szukaj: `node narzedzia/na_zywo_szukaj.js`
 
 ## Wdrożenie
 

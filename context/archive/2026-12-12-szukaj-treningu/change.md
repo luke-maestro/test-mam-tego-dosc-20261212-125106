@@ -1,10 +1,10 @@
 ---
 change_id: szukaj-treningu
 title: Ania szuka treningu po rodzaju w polu szukania na stronie głównej
-status: impl_reviewed
+status: archived
 created: 2026-12-12
 updated: 2026-12-12
-archived_at: null
+archived_at: 2026-12-12T12:57:19Z
 ---
 
 ## Notes

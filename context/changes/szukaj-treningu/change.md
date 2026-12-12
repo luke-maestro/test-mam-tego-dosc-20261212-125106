@@ -73,3 +73,7 @@ archived_at: null
   - Odrzucone prostsze warianty: (a) filtr skryptem w przeglądarce — wymaga kodu po stronie przeglądarki, którego test odpowiedzi strony nie sprawdzi; (b) szukanie po wszystkich polach naraz — poza zakresem US-03, które mówi o rodzaju
 - Najbliżej konfliktu: ochrona pierwszej publikacji flagą — przechodzi, bo zmiana nie rusza kodu wejścia, a szukanie działa tylko za tą samą flagą co lista.
 - Niezależny przegląd: brak konfliktów z roadmapą i PRD; poprawione: z bloku usunięto dodatki agenta bez zdarzenia, w którym mniejsza wersja zawiodła (dopasowanie bez względu na wielkość liter i spacje, napis „Brak treningów tego rodzaju”)
+
+## Zatrzymania autopilota
+
+- czas: 2026-12-12 12:54 · krok: implement · powód: odmowa uprawnień: Bash: git add src/index.js test/szukaj.test.js narzedzia/na_zywo_szukaj.js CLAUDE.md context/changes/szukaj-treningu/plan.md context/changes/szukaj-treningu/change.md context/changes/szukaj-treningu/runs; python3 /tmp/przebieg-rozmowy-4z44cwqw/grupa-1/publikacja-bezpieczenstwo/sta… · zrobiono: przyjęcie · skutek: krok przyjęty, łańcuch dalej

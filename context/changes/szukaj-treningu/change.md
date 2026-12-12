@@ -1,7 +1,7 @@
 ---
 change_id: szukaj-treningu
 title: Ania szuka treningu po rodzaju w polu szukania na stronie głównej
-status: implemented
+status: impl_reviewed
 created: 2026-12-12
 updated: 2026-12-12
 archived_at: null
@@ -77,3 +77,9 @@ archived_at: null
 ## Zatrzymania autopilota
 
 - czas: 2026-12-12 12:54 · krok: implement · powód: odmowa uprawnień: Bash: git add src/index.js test/szukaj.test.js narzedzia/na_zywo_szukaj.js CLAUDE.md context/changes/szukaj-treningu/plan.md context/changes/szukaj-treningu/change.md context/changes/szukaj-treningu/runs; python3 /tmp/przebieg-rozmowy-4z44cwqw/grupa-1/publikacja-bezpieczenstwo/sta… · zrobiono: przyjęcie · skutek: krok przyjęty, łańcuch dalej
+
+## Decyzje triage
+
+### context/changes/szukaj-treningu/reviews/impl-review.md
+
+- F1 — Szukanie rozróżnia wielkość liter i spacje wokół słowa (OBSERVATION, src/index.js:17): AUTO-SKIP (przypadek szczególny): Ścisła równość tekstu jest zgodna z `change.md` i z planem, który świadomie usunął dopasowanie bez względu na wielkość liter i spacje, więc „Bieg” albo „bieg ” z pustym wynikiem to przypadek poza kryteriami C1–C4 i poza „Chroni przed”. Ewentualną regułę dopasowania ustawia osobna zmiana.
